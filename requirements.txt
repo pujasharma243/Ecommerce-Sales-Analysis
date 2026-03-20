@@ -1,0 +1,9 @@
+## Requirements for this project :
+1) MySQL
+2)Jupyter Notebook
+3)PowerbI
+4)pandas
+5)numpy
+6)matplotlib
+7)seaborn
+8)mysql-connector-pythony
